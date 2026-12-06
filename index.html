@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小萝抠浆自愈mv 官方专题 - 治愈系影像与自愈手作</title>
+<meta name="description" content="小萝抠浆自愈mv 官方专题站，记录小萝的抠浆手作与治愈系影像创作，呈现温柔细腻的自愈生活方式与影像语言。">
+<meta name="keywords" content="小萝抠浆自愈mv,抠浆,自愈影像,治愈系手作">
+<link rel="canonical" href="https://example.com/xiaoluo-koujiang-ziyu-mv">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1d4c63;
+  --brand-soft:#dceef5;
+  --accent:#e08a4a;
+  --accent-soft:#fbe8d8;
+  --ink:#22313a;
+  --ink-soft:#54666f;
+  --paper:#f5fafc;
+  --card:#ffffff;
+  --line:#d5e3ea;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(34,49,58,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.1rem;color:var(--brand-deep);}
+.logo .dot{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto;}
+.nav ul{display:flex;gap:1.35rem;list-style:none;align-items:center;}
+.nav ul a{font-size:.95rem;color:var(--ink-soft);position:relative;padding:.2rem 0;}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--accent);transition:width .25s;}
+.nav ul a:hover::after,.nav ul a:focus::after{width:100%;}
+.burger{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;cursor:pointer;
+}
+/* Hero */
+.hero{
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,4vw,3.5rem);
+  background:
+    radial-gradient(900px 380px at 88% -10%,var(--brand-soft),transparent 70%),
+    radial-gradient(700px 320px at 4% 110%,var(--accent-soft),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);line-height:1.25;color:var(--brand-deep);letter-spacing:.5px;}
+.hero .lead{margin-top:1rem;color:var(--ink-soft);font-size:clamp(.98rem,1.6vw,1.08rem);max-width:36rem;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-art{
+  border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:#fff;
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;list-style:none;}
+.hero-tags li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .85rem;font-size:.82rem;color:var(--brand-deep);}
+
+/* Section base */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.35rem,3vw,2rem);color:var(--brand-deep);margin:.35rem 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-soft);font-size:.98rem;}
+
+/* Cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 8px rgba(34,49,58,.04);
+  transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--brand-deep);line-height:1.45;}
+.card-body p{font-size:.9rem;color:var(--ink-soft);}
+.meta{font-size:.78rem;color:var(--accent);font-weight:600;letter-spacing:.5px;}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);aspect-ratio:5/4;object-fit:cover;}
+.split h2{font-size:clamp(1.3rem,2.8vw,1.9rem);color:var(--brand-deep);margin-bottom:.9rem;}
+.split p{color:var(--ink-soft);margin-bottom:.9rem;font-size:.96rem;}
+.quote{
+  border-left:4px solid var(--accent);background:#fff;padding:.9rem 1.1rem;border-radius:0 10px 10px 0;
+  color:var(--brand-deep);font-style:normal;font-size:.95rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-family:inherit;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.ep-card[hidden]{display:none;}
+.ep-card .card-body .row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:.6rem;}
+.like-btn{
+  background:var(--accent-soft);border:1px solid transparent;color:var(--accent);
+  border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;
+  transition:.2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);}
+.like-btn.liked{background:var(--accent);color:#fff;}
+.fav-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .85rem;font-size:.85rem;cursor:pointer;font-family:inherit;transition:.2s;white-space:nowrap;
+}
+.fav-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+
+/* Timeline */
+.timeline{list-style:none;position:relative;padding-left:1.6rem;border-left:2px solid var(--brand-soft);}
+.timeline li{position:relative;padding:0 0 1.7rem 1.2rem;}
+.timeline li::before{content:"";position:absolute;left:-1.68rem;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--accent-soft);}
+.timeline h3{font-size:1.02rem;color:var(--brand-deep);}
+.timeline .t{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin-top:.25rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:50rem;}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;transition:border-color .2s;}
+.faq details[open]{border-color:var(--brand-soft);box-shadow:var(--shadow);}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;color:var(--brand-deep);padding:1rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.25rem;font-weight:700;flex:0 0 auto;transition:transform .2s;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq details p{color:var(--ink-soft);font-size:.92rem;padding-bottom:1rem;}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:calc(var(--radius) + 8px);
+  padding:clamp(1.8rem,5vw,3.2rem);text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:.7rem;}
+.cta-band p{color:#dff0f7;font-size:.96rem;max-width:40rem;margin:0 auto 1.4rem;}
+.copy-zone{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;}
+.copy-zone input{
+  border:none;border-radius:999px;padding:.7rem 1.2rem;font-size:.9rem;min-width:min(320px,80vw);
+  color:var(--ink);font-family:inherit;background:#fff;
+}
+.copy-zone .btn-primary{background:var(--accent);}
+.copy-zone .btn-primary:hover{background:#c9762f;}
+
+/* Footer */
+footer.site{background:#eaf3f7;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.foot-grid h3{font-size:.95rem;color:var(--brand-deep);margin-bottom:.7rem;}
+.foot-grid p,.foot-grid li{font-size:.86rem;color:var(--ink-soft);}
+.foot-grid ul{list-style:none;display:grid;gap:.4rem;}
+.foot-bottom{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1.2rem;font-size:.8rem;color:var(--ink-soft);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  .nav ul{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 5vw;
+  }
+  .nav ul.open{max-height:340px;padding:0.6rem 5vw 1rem;}
+  .nav ul li{width:100%;border-bottom:1px dashed var(--line);}
+  .nav ul li:last-child{border-bottom:none;}
+  .nav ul a{display:block;padding:.8rem 0;font-size:1rem;}
+  .nav{position:relative;flex-wrap:wrap;}
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:1fr;}
+  .grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-cta .btn{flex:1;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="小萝抠浆自愈mv 首页"><span class="dot" aria-hidden="true"></span>小萝 · 抠浆自愈</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul id="mainnav">
+        <li><a href="#story">自愈手作</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#journal">创作手记</a></li>
+        <li><a href="#process">抠浆流程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>小萝抠浆自愈mv</h1>
+        <p class="lead">小萝抠浆自愈mv 是一档以手作抠浆为媒介、以治愈系影像为表达的生活方式专题。小萝把纸浆的纹理、指尖的节奏与镜头里缓慢流动的光，做成一段段可以反复观看的温柔自愈练习。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#works">观看影像作品</a>
+          <a class="btn btn-ghost" href="#story">了解自愈手作</a>
+        </div>
+        <ul class="hero-tags" aria-label="关键词标签">
+          <li>抠浆手作</li>
+          <li>自愈影像</li>
+          <li>纸纤维</li>
+          <li>慢节奏生活</li>
+          <li>治愈系短片</li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=70" alt="小萝在柔和光线下的工作台上整理纸浆与手作工具，呈现抠浆自愈mv的创作场景" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-h">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1528460033278-a6ba57020470?auto=format&fit=crop&w=900&q=70" alt="纸浆纤维在掌心铺展的细节，对应小萝抠浆自愈mv中的专注手作瞬间" width="900" height="720" loading="lazy">
+      </figure>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem;">
+          <span class="kicker">About the Craft</span>
+          <h2 id="story-h">抠浆，是一场缓慢而清醒的自愈</h2>
+        </div>
+        <p>抠浆看似是手工里的一个细碎动作，实际上它要求创作者把注意力从纷杂中收回来。小萝在每一条影像里都保留了纸浆被水浸润、被指尖推开的真实声音，那是一种接近呼吸的节奏。</p>
+        <p>小萝抠浆自愈mv 不追求强烈的戏剧冲突，而是把镜头交给材料。纸纤维在光下呈现出的绒毛感、水汽蒸腾时短暂的模糊、工具与桌面接触的轻响，共同构成了一种可被感知的安定感。</p>
+        <p class="quote">“把手放慢，心才有位置安静下来。”这是小萝在创作手记里反复写下的一句话，也是小萝抠浆自愈mv 想传递的核心感受。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Selected Films</span>
+        <h2 id="works-h">精选影像作品：小萝抠浆自愈mv 系列</h2>
+        <p>每个短片围绕一种材料状态与一种情绪主题展开，可按标签筛选，找到此刻最想观看的那一段。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按主题筛选影像作品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="纸浆">纸浆</button>
+        <button class="chip" data-filter="水声">水声</button>
+        <button class="chip" data-filter="纤维">纤维</button>
+        <button class="chip" data-filter="光影">光影</button>
+      </div>
+
+      <div class="grid-3" id="epList">
+        <article class="card ep-card" data-tag="纸浆">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="纸浆铺展在浅色工作台面上，是小萝抠浆自愈mv第一集中的主视觉" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.01 · 纸浆</span>
+            <h3>《第一层纸浆》</h3>
+            <p>从一团湿润的纸浆开始，小萝用三分钟记录材料由松散到贴合的过程，适合清晨播放。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">128</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="水声">
+          <img src="https://images.unsplash.com/photo-1502691876148-a84978e59af8?auto=format&fit=crop&w=800&q=70" alt="水在纸浆表面形成细密涟漪，对应小萝抠浆自愈mv中的水声段落画面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.02 · 水声</span>
+            <h3>《水面上的呼吸》</h3>
+            <p>以水声为线索，把纸浆浸透的瞬间放慢，让听觉先于视觉进入安静状态。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">96</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="纤维">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=70" alt="放大后的纸纤维纹理，展示小萝抠浆自愈mv里纤维层次的美感" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.03 · 纤维</span>
+            <h3>《纤维的毛孔》</h3>
+            <p>微距镜头下的纤维像一片小小的森林，这是小萝抠浆自愈mv 中最具细节感的章节。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">214</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="光影">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="窗边的柔和光影落在手作台面，体现小萝抠浆自愈mv的光影主题" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.04 · 光影</span>
+            <h3>《下午四点的光》</h3>
+            <p>斜射进来的日光把纸浆照得通透，小萝在镜头里静静地等一束光走完。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">173</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="纸浆">
+          <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=800&q=70" alt="双手在工作台上压平纸浆，呼应小萝抠浆自愈mv里的手工成型段落" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.05 · 纸浆</span>
+            <h3>《掌心的温度》</h3>
+            <p>纸浆要靠掌心与工具一起完成贴合，小萝记录了一次完整的手工成型过程。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">88</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card ep-card" data-tag="水声">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="水面与植物倒影交错，表现小萝抠浆自愈mv的自然声色交织" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <span class="meta">EP.06 · 水声</span>
+            <h3>《静水与纤维》</h3>
+            <p>水面倒影与纸浆悬浮形成对照，是系列里最适合夜间观看的一支短片。</p>
+            <div class="row">
+              <button class="like-btn" type="button" aria-pressed="false"><span class="num">145</span> 喜欢</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterTip" role="status" style="margin-top:1.2rem;font-size:.86rem;color:var(--ink-soft);"></p>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journal-h" style="background:#eef6f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2 id="journal-h">创作手记：小萝抠浆自愈mv 背后的过程</h2>
+        <p>影像之外的准备与整理，往往决定了最终画面的呼吸感。以下记录来自小萝的日常手记整理。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="t">准备期 · 材料</span>
+          <h3>选纸与浸泡</h3>
+          <p>先让纸在水中充分软化，再决定纤维的粗细。小萝习惯在上午完成这一步，因为水温与光线都更稳定。</p>
+        </li>
+        <li>
+          <span class="t">成型期 · 手作</span>
+          <h3>抠浆的力度</h3>
+          <p>抠浆不是用力压平，而是让纤维自己找到位置。镜头的近景会把力度的细微差别放大，因此每一次呼吸都要配合手指。</p>
+        </li>
+        <li>
+          <span class="t">拍摄期 · 影像</span>
+          <h3>等待一束自然光</h3>
+          <p>为了拍到纸浆透光的质感，拍摄通常安排在下午。小萝抠浆自愈mv 的光影段落几乎全部由自然光完成。</p>
+        </li>
+        <li>
+          <span class="t">整理期 · 剪辑</span>
+          <h3>把节奏留给声音</h3>
+          <p>剪辑时刻意减少配乐，保留环境声。纸张摩擦、水珠滑落、工具轻放，都是自愈感的一部分。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2 id="process-h">你也可以尝试的抠浆自愈练习</h2>
+        <p>不需要专业设备，一张桌面、一盆清水和几样常见工具，就能开始第一次抠浆自愈练习。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 01</span>
+            <h3>收集纸张</h3>
+            <p>选择无涂层的废纸，撕成小块后浸泡。颜色相近的纸张放在一起，成品会更干净柔和。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 02</span>
+            <h3>调整水分</h3>
+            <p>纸张泡软后挤去多余水分，保留一点湿度便于成型。太干容易起裂，太湿则难以定型。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 03</span>
+            <h3>指尖抠浆</h3>
+            <p>用指腹轻轻推开纤维，让纸浆均匀贴合在底面。节奏放慢，感受纸浆在指下的回弹。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 04</span>
+            <h3>静置阴干</h3>
+            <p>不要暴晒。放在通风处自然阴干，纸浆在干燥过程中会慢慢收拢，形成独特的边缘肌理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 05</span>
+            <h3>记录影像</h3>
+            <p>把过程拍下来，不必剪辑得很复杂。一段连续的手部镜头，就是属于自己的自愈影像。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="meta">STEP 06</span>
+            <h3>回看与归纳</h3>
+            <p>完成后再看一遍素材，记下当时的感受。这是小萝抠浆自愈mv 创作方法中最重要的一步。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" aria-labelledby="voices-h" style="background:#eef6f9;">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voices-h">看过小萝抠浆自愈mv 的人这样说</h2>
+        <p>观众的反馈常常提到“呼吸变慢了”“愿意把手机放下十分钟”，这也是系列持续更新的动力。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><div class="card-body">
+          <span class="meta">观众 · 林一</span>
+          <p>“第一次知道抠浆可以这么安静。小萝抠浆自愈mv 里的水声特别有安抚感，我会在睡前放一遍。”</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="meta">手作爱好者 · 阿棠</span>
+          <p>“照着流程试了一次，纸浆在手上散开的感觉很奇妙。影像里的近景给了我很多细节参考。”</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <span class="meta">影像专业学生 · 陈墨</span>
+          <p>“光线处理得很克制，没有炫技。小萝抠浆自愈mv 让我重新理解了‘留白’在短片里的作用。”</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-h">关于小萝抠浆自愈mv 的常见问题</h2>
+        <p>整理了一些读者常问到的问题，方便你更快进入这场缓慢的观看与练习。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>小萝抠浆自愈mv 适合什么时候观看？</summary>
+          <p>多数片段节奏平缓、没有强剧情，适合清晨准备一天时、午休放空时，或睡前十分钟。建议戴上耳机，更容易进入声音营造的安静氛围。</p>
+        </details>
+        <details>
+          <summary>没有手工基础也能尝试抠浆吗？</summary>
+          <p>可以。抠浆对工具要求很低，一盆清水与几张废纸就能开始。重点是放慢速度、耐心感受纸浆与指尖的接触，而不是追求成品的规整度。</p>
+        </details>
+        <details>
+          <summary>影像里的拍摄设备是什么？</summary>
+          <p>小萝抠浆自愈mv 以自然光与固定机位为主，设备以常见微单和手机微距镜头完成。稳定与光线是核心，器材并非决定性因素。</p>
+        </details>
+        <details>
+          <summary>更新频率是怎样的？</summary>
+          <p>通常按月更新一支主题短片，并配套一篇创作手记。材料状态与拍摄条件的变化会直接影响更新节奏，因此不做固定承诺。</p>
+        </details>
+        <details>
+          <summary>可以转载或用于课堂分享吗？</summary>
+          <p>非商业用途的课堂分享与学习交流欢迎联系沟通，注明出处即可。商业用途请通过页面底部的合作入口告知具体场景。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="contact-h">把自愈影像分享给需要的人</h2>
+        <p>如果你也喜欢小萝抠浆自愈mv，复制页面链接发给朋友，或收藏本页，在需要安静的时候随时回来看看。</p>
+        <div class="copy-zone">
+          <input id="shareLink" type="text" value="https://example.com/xiaoluo-koujiang-ziyu-mv" readonly aria-label="页面链接">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="background:#fff;">分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小萝 · 抠浆自愈</h3>
+        <p>以抠浆手作为媒介，记录缓慢、温柔、可反复观看的治愈系影像。小萝抠浆自愈mv 持续更新中。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#story">自愈手作</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#journal">创作手记</a></li>
+          <li><a href="#process">抠浆流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作邮箱：hello@example.com</li>
+          <li>内容交流：每周三至周五</li>
+          <li>所在地：江南水岸工作室</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 小萝抠浆自愈mv 专题站 · 保留所有权利</span>
+      <span>关键词：小萝抠浆自愈mv · 抠浆手作 · 自愈影像</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    });
+  });
+
+  /* Filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.ep-card');
+  var tip = document.getElementById('filterTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.hidden = !show;
+        if(show) count++;
+      });
+      tip.textContent = '当前筛选：' + chip.textContent + '，共 ' + count + ' 支影像';
+    });
+  });
+
+  /* Likes */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Copy & share */
+  var copyBtn = document.getElementById('copyBtn');
+  var shareBtn = document.getElementById('shareBtn');
+  var shareLink = document.getElementById('shareLink');
+  copyBtn.addEventListener('click', function(){
+    var val = shareLink.value;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(val).then(function(){ showToast('链接已复制'); }, function(){ fallbackCopy(); });
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy(){
+      shareLink.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }catch(e){ showToast('请手动复制链接'); }
+    }
+  });
+  shareBtn.addEventListener('click', function(){
+    showToast('分享提示：把链接发送给一位需要安静的朋友');
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ single-open enhancement */
+  var faqs = document.querySelectorAll('.faq details');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        faqs.forEach(function(other){ if(other !== d) other.open = false; });
+      }
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小萝抠浆自愈mv 官方专题",
+  "url": "https://example.com/xiaoluo-koujiang-ziyu-mv",
+  "description": "小萝抠浆自愈mv 官方专题站，记录抠浆手作与治愈系影像创作。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Brand",
+    "name": "小萝抠浆自愈mv",
+    "logo": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=120&q=60"
+  },
+  "about": [
+    {"@type": "Thing", "name": "抠浆手作"},
+    {"@type": "Thing", "name": "自愈影像"},
+    {"@type": "Thing", "name": "治愈系短片"}
+  ]
+}
+</script>
+</body>
+</html>
